@@ -1,0 +1,62 @@
+/* Theme Variables */
+:root {
+    --primary-color: #667eea;
+    --secondary-color: #764ba2;
+    --danger-color: #ff6b6b;
+    --danger-hover: #ff5252;
+    --text-color: #333;
+    --lighten-text: #999;
+    --background-light: #f7f7f7;
+    --background-lighter: #f0f0f0;
+    --border-color: #ddd;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    --border-radius: 5px;
+    --transition: 0.3s;
+}
+
+/* Alternative Theme - Dark Mode (Optional) */
+body.dark-theme {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+body.dark-theme .container {
+    background: #0f3460;
+    color: #ecf0f1;
+}
+
+body.dark-theme h1 {
+    color: #ecf0f1;
+}
+
+body.dark-theme .task-item {
+    background: #16213e;
+    color: #ecf0f1;
+}
+
+body.dark-theme .task-text {
+    color: #ecf0f1;
+}
+
+body.dark-theme .stats {
+    background: #16213e;
+}
+
+body.dark-theme .stat-item {
+    background: #0f3460;
+}
+
+body.dark-theme .stat-value {
+    color: #00d4ff;
+}
+
+body.dark-theme #taskInput {
+    background: #16213e;
+    color: #ecf0f1;
+    border-color: #444;
+}
+
+body.dark-theme .filter-btn {
+    background: #16213e;
+    color: #ecf0f1;
+    border-color: #444;
+}
